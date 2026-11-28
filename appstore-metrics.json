@@ -1,7 +1,7 @@
 {
   "report_date": "2026-11-24",
-  "requested_report_date": "2026-11-26",
-  "fetched_at": "2026-11-27T16:21:28.589288+00:00",
+  "requested_report_date": "2026-11-27",
+  "fetched_at": "2026-11-28T15:14:40.716731+00:00",
   "status": "ok",
   "downloads": 0,
   "updates": 4,
@@ -10,8 +10,9 @@
   "revenue": 0.0,
   "revenue_currency": null,
   "active_subscribers": {
-    "monthly": 1,
-    "yearly": 1
+    "monthly": 0,
+    "yearly": 0,
+    "_note": "404 from Apple for reportDate=2026-11-27 \u2014 treated as zero, but confirm this isn't masking a real failure"
   },
   "subscription_events": {},
   "reviews": {
