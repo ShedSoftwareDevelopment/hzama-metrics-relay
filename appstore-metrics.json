@@ -1,17 +1,19 @@
 {
-  "report_date": "2026-11-27",
-  "requested_report_date": "2026-12-02",
-  "fetched_at": "2026-12-03T06:37:09.362559+00:00",
-  "status": "error",
+  "report_date": "2026-11-28",
+  "requested_report_date": "2026-12-03",
+  "fetched_at": "2026-12-04T14:30:42.670378+00:00",
+  "status": "ok",
   "downloads": 0,
   "updates": 0,
   "monthly_subs": 0,
   "yearly_subs": 0,
   "revenue": 0.0,
   "revenue_currency": null,
-  "_note": "404 from Apple for reportDate=2026-11-27 \u2014 treated as zero, but confirm this isn't masking a real failure",
+  "_note": "404 from Apple for reportDate=2026-11-28 \u2014 treated as zero, but confirm this isn't masking a real failure",
   "active_subscribers": {
-    "error": "HTTP 500: {\r\n\t\"errors\": [{\r\n\t\t\"status\": \"500\",\r\n\t\t\"code\": \"UNEXPECTED_ERROR\",\r\n\t\t\"title\": \"An unexpected error occurred.\",\r\n\t\t\"detail\": \"An unexpected error occurred on the server side. If this issue continues, contact us at https://developer.apple.com/contact/.\"\r\n\t}]\r\n}"
+    "monthly": 0,
+    "yearly": 0,
+    "_note": "404 from Apple for reportDate=2026-12-03 \u2014 treated as zero, but confirm this isn't masking a real failure"
   },
   "subscription_events": {},
   "reviews": {
