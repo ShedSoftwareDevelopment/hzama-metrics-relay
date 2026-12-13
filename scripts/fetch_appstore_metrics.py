@@ -86,6 +86,7 @@ def fetch_sales(client: AppleClient, vendor_number: str, report_date: str):
     text = gzip.decompress(resp.content).decode("utf-8")
     reader = csv.DictReader(io.StringIO(text), delimiter="\t")
     downloads = updates = monthly_subs = yearly_subs = 0
+    paid_subs = free_subs = 0
     revenue_by_currency: dict = {}
     for row in reader:
         sku = row.get("SKU", "")
@@ -104,6 +105,12 @@ def fetch_sales(client: AppleClient, vendor_number: str, report_date: str):
             proceeds = float(row.get("Developer Proceeds", "0") or 0)
             currency = row.get("Currency of Proceeds", "")
             revenue_by_currency[currency] = revenue_by_currency.get(currency, 0.0) + proceeds * units
+            # A unit with proceeds is a real payment; a £0 unit is a free
+            # trial, offer code or promo, which should not count as paid.
+            if proceeds > 0:
+                paid_subs += units
+            else:
+                free_subs += units
             if sku == MONTHLY_PRODUCT_ID:
                 monthly_subs += units
             else:
@@ -122,6 +129,9 @@ def fetch_sales(client: AppleClient, vendor_number: str, report_date: str):
         "yearly_subs": yearly_subs,
         "revenue": revenue,
         "revenue_currency": revenue_currency,
+        "paid_subs": paid_subs,
+        "free_subs": free_subs,
+        "proceeds_by_currency": {k: round(v, 2) for k, v in revenue_by_currency.items()},
     }
 
 
