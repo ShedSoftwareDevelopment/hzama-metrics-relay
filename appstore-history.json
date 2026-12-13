@@ -1,0 +1,339 @@
+{
+ "launch": "2026-09-02",
+ "days": {
+  "2026-09-02": {
+   "downloads": 1,
+   "updates": 0,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:12:57.530351+00:00"
+  },
+  "2026-09-03": {
+   "downloads": 1,
+   "updates": 0,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:12:58.699528+00:00"
+  },
+  "2026-09-04": {
+   "downloads": 3,
+   "updates": 0,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:12:59.898700+00:00"
+  },
+  "2026-09-05": {
+   "downloads": 3,
+   "updates": 0,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:13:01.075446+00:00"
+  },
+  "2026-09-06": {
+   "downloads": 1,
+   "updates": 0,
+   "monthly_subs": 0,
+   "yearly_subs": 1,
+   "revenue": 0.0,
+   "revenue_currency": "GBP",
+   "paid_subs": 0,
+   "free_subs": 1,
+   "proceeds_by_currency": {
+    "GBP": 0.0
+   },
+   "fetched_at": "2026-12-13T09:13:02.246213+00:00"
+  },
+  "2026-09-07": {
+   "downloads": 2,
+   "updates": 0,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:13:03.437851+00:00"
+  },
+  "2026-09-09": {
+   "downloads": 0,
+   "updates": 2,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:13:05.376647+00:00"
+  },
+  "2026-09-10": {
+   "downloads": 0,
+   "updates": 6,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:13:06.535308+00:00"
+  },
+  "2026-09-11": {
+   "downloads": 1,
+   "updates": 0,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:13:07.760855+00:00"
+  },
+  "2026-09-12": {
+   "downloads": 4,
+   "updates": 0,
+   "monthly_subs": 1,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": "USD",
+   "paid_subs": 0,
+   "free_subs": 1,
+   "proceeds_by_currency": {
+    "USD": 0.0
+   },
+   "fetched_at": "2026-12-13T09:13:08.975173+00:00"
+  },
+  "2026-09-19": {
+   "downloads": 6,
+   "updates": 0,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:13:16.980678+00:00"
+  },
+  "2026-09-20": {
+   "downloads": 2,
+   "updates": 0,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:13:18.170523+00:00"
+  },
+  "2026-09-21": {
+   "downloads": 1,
+   "updates": 0,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:13:19.459688+00:00"
+  },
+  "2026-09-22": {
+   "downloads": 3,
+   "updates": 0,
+   "monthly_subs": 1,
+   "yearly_subs": 0,
+   "revenue": 3.5,
+   "revenue_currency": "USD",
+   "paid_subs": 1,
+   "free_subs": 0,
+   "proceeds_by_currency": {
+    "USD": 3.5
+   },
+   "fetched_at": "2026-12-13T09:13:20.649750+00:00"
+  },
+  "2026-10-08": {
+   "downloads": 1,
+   "updates": 0,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:13:31.348854+00:00"
+  },
+  "2026-10-10": {
+   "downloads": 0,
+   "updates": 1,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:13:33.208049+00:00"
+  },
+  "2026-10-12": {
+   "downloads": 0,
+   "updates": 0,
+   "monthly_subs": 1,
+   "yearly_subs": 0,
+   "revenue": 3.5,
+   "revenue_currency": "USD",
+   "paid_subs": 1,
+   "free_subs": 0,
+   "proceeds_by_currency": {
+    "USD": 3.5
+   },
+   "fetched_at": "2026-12-13T09:13:35.101755+00:00"
+  },
+  "2026-10-18": {
+   "downloads": 1,
+   "updates": 0,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:13:39.018715+00:00"
+  },
+  "2026-10-20": {
+   "downloads": 1,
+   "updates": 0,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:13:40.883646+00:00"
+  },
+  "2026-11-01": {
+   "downloads": 1,
+   "updates": 0,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:13:47.861082+00:00"
+  },
+  "2026-11-12": {
+   "downloads": 0,
+   "updates": 0,
+   "monthly_subs": 1,
+   "yearly_subs": 0,
+   "revenue": 3.5,
+   "revenue_currency": "USD",
+   "paid_subs": 1,
+   "free_subs": 0,
+   "proceeds_by_currency": {
+    "USD": 3.5
+   },
+   "fetched_at": "2026-12-13T09:13:54.557768+00:00"
+  },
+  "2026-11-21": {
+   "downloads": 1,
+   "updates": 0,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:13:59.959034+00:00"
+  },
+  "2026-11-23": {
+   "downloads": 0,
+   "updates": 3,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:14:01.812303+00:00"
+  },
+  "2026-11-24": {
+   "downloads": 0,
+   "updates": 4,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:14:03.147779+00:00"
+  },
+  "2026-12-09": {
+   "downloads": 0,
+   "updates": 1,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:14:11.728484+00:00"
+  },
+  "2026-12-11": {
+   "downloads": 1,
+   "updates": 0,
+   "monthly_subs": 0,
+   "yearly_subs": 0,
+   "revenue": 0.0,
+   "revenue_currency": null,
+   "paid_subs": 0,
+   "free_subs": 0,
+   "proceeds_by_currency": {},
+   "fetched_at": "2026-12-13T09:14:13.560482+00:00"
+  }
+ },
+ "totals": {
+  "days_recorded": 26,
+  "days_missing": 76,
+  "downloads": 34,
+  "paid_subs": 3,
+  "free_subs": 2,
+  "proceeds_by_currency": {
+   "GBP": 0.0,
+   "USD": 10.5
+  }
+ },
+ "updated_at": "2026-12-13T09:14:14.532107+00:00"
+}
