@@ -29,6 +29,15 @@ jobs:
           ASC_VENDOR_NUMBER: ${{ secrets.ASC_VENDOR_NUMBER }}
         run: python scripts/fetch_appstore_metrics.py
 
+      - name: Fill in missed days in the App Store history
+        continue-on-error: true
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+          ASC_VENDOR_NUMBER: ${{ secrets.ASC_VENDOR_NUMBER }}
+        run: python scripts/backfill_appstore_history.py
+
       - name: Fetch Supabase usage metrics
         env:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
@@ -38,6 +47,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add appstore-metrics.json supabase-metrics.json
+          git add appstore-metrics.json supabase-metrics.json appstore-history.json
           git diff --quiet --cached || git commit -m "Update App Store and Supabase metrics"
           git push
