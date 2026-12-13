@@ -51,7 +51,8 @@ def main():
     d = LAUNCH
     while d <= yesterday:
         key = d.isoformat()
-        if key not in days or d >= recheck_from:
+        # Days fetched before re-downloads were split out are fetched again once.
+        if key not in days or d >= recheck_from or "redownloads" not in days[key]:
             todo.append(key)
         d += datetime.timedelta(days=1)
 
@@ -76,6 +77,8 @@ def main():
         "days_recorded": len(history["days"]),
         "days_missing": (yesterday - LAUNCH).days + 1 - len(history["days"]),
         "downloads": sum(r.get("downloads", 0) for r in rows),
+        "redownloads": sum(r.get("redownloads", 0) for r in rows),
+        "updates": sum(r.get("updates", 0) for r in rows),
         "paid_subs": sum(r.get("paid_subs", 0) for r in rows),
         "free_subs": sum(r.get("free_subs", 0) for r in rows),
         "proceeds_by_currency": {},
