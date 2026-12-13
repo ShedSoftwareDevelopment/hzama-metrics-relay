@@ -85,7 +85,7 @@ def fetch_sales(client: AppleClient, vendor_number: str, report_date: str):
 
     text = gzip.decompress(resp.content).decode("utf-8")
     reader = csv.DictReader(io.StringIO(text), delimiter="\t")
-    downloads = updates = monthly_subs = yearly_subs = 0
+    downloads = updates = redownloads = monthly_subs = yearly_subs = 0
     paid_subs = free_subs = 0
     revenue_by_currency: dict = {}
     for row in reader:
@@ -97,8 +97,12 @@ def fetch_sales(client: AppleClient, vendor_number: str, report_date: str):
         # this check "downloads" silently includes update installs too.
         product_type = row.get("Product Type Identifier", "")
         if sku == APP_SKU:
-            if product_type == "7":
+            # Product types come with device suffixes (7, 7F, 7T; 3, 3F, 3T):
+            # 7x = update, 3x = re-download of an app the user already had.
+            if product_type.startswith("7"):
                 updates += units
+            elif product_type.startswith("3"):
+                redownloads += units
             else:
                 downloads += units
         elif sku in (MONTHLY_PRODUCT_ID, YEARLY_PRODUCT_ID):
@@ -125,6 +129,7 @@ def fetch_sales(client: AppleClient, vendor_number: str, report_date: str):
     return {
         "downloads": downloads,
         "updates": updates,
+        "redownloads": redownloads,
         "monthly_subs": monthly_subs,
         "yearly_subs": yearly_subs,
         "revenue": revenue,
