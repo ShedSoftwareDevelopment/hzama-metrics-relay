@@ -334,7 +334,7 @@
    "paid_subs": 0,
    "free_subs": 0,
    "proceeds_by_currency": {},
-   "fetched_at": "2026-12-15T00:59:21.356869+00:00"
+   "fetched_at": "2026-12-16T02:03:17.676946+00:00"
   },
   "2026-12-11": {
    "downloads": 1,
@@ -347,12 +347,12 @@
    "paid_subs": 0,
    "free_subs": 0,
    "proceeds_by_currency": {},
-   "fetched_at": "2026-12-15T00:59:23.432824+00:00"
+   "fetched_at": "2026-12-16T02:03:20.020127+00:00"
   }
  },
  "totals": {
   "days_recorded": 26,
-  "days_missing": 78,
+  "days_missing": 79,
   "downloads": 33,
   "redownloads": 1,
   "updates": 17,
@@ -363,5 +363,5 @@
    "USD": 10.5
   }
  },
- "updated_at": "2026-12-15T00:59:25.560494+00:00"
+ "updated_at": "2026-12-16T02:03:23.036539+00:00"
 }
