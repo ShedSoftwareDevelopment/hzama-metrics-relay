@@ -347,12 +347,12 @@
    "paid_subs": 0,
    "free_subs": 0,
    "proceeds_by_currency": {},
-   "fetched_at": "2026-12-16T16:52:39.551697+00:00"
+   "fetched_at": "2026-12-17T12:38:59.927676+00:00"
   }
  },
  "totals": {
   "days_recorded": 26,
-  "days_missing": 79,
+  "days_missing": 80,
   "downloads": 33,
   "redownloads": 1,
   "updates": 17,
@@ -363,5 +363,5 @@
    "USD": 10.5
   }
  },
- "updated_at": "2026-12-16T16:52:41.714542+00:00"
+ "updated_at": "2026-12-17T12:39:02.766435+00:00"
 }
