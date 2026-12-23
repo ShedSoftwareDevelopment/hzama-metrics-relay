@@ -352,7 +352,7 @@
  },
  "totals": {
   "days_recorded": 26,
-  "days_missing": 85,
+  "days_missing": 86,
   "downloads": 33,
   "redownloads": 1,
   "updates": 17,
@@ -363,5 +363,5 @@
    "USD": 10.5
   }
  },
- "updated_at": "2026-12-22T13:42:32.610887+00:00"
+ "updated_at": "2026-12-23T13:21:53.662061+00:00"
 }
