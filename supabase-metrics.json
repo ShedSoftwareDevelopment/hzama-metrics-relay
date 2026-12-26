@@ -1,6 +1,6 @@
 {
-  "report_date": "2026-12-24",
-  "fetched_at": "2026-12-25T13:20:04.138147+00:00",
+  "report_date": "2026-12-25",
+  "fetched_at": "2026-12-26T12:39:56.103805+00:00",
   "status": "ok",
   "total_profiles": 7,
   "new_profiles_yesterday": 0,
@@ -12,8 +12,8 @@
   "active_users_7d": 0,
   "total_distance_km": 2.8,
   "calibration_method_breakdown": {
-    "none": 3,
     "height": 3,
+    "none": 3,
     "gps": 1
   }
 }
